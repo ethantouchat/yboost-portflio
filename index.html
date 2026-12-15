@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio - Ethan Touchat</title>
+  <link rel="stylesheet" href="style.min.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <header class="site-header">
+    <a class="wordmark" href="#">Ethan <span>Touchat</span></a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <a href="#apropos">À propos</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" type="button" aria-label="Changer de thème">
+      <span class="theme-icon">◐</span>
+      <span class="theme-label">Thème</span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap">
+      <div>
+        <p class="eyebrow"><span class="status-dot"></span>Étudiant à Ynov</p>
+        <h1>Étudiant en <span class="highlight">informatique.</span></h1>
+        <p class="hero-intro">Je suis Ethan Touchat, étudiant à Ynov. Je développe mes compétences en programmation et création de sites web avec HTML, CSS et JavaScript.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projets">Voir mes projets <span>↗</span></a>
+          <a class="text-link" href="#contact">Me contacter <span>→</span></a>
+        </div>
+        <div class="hero-meta">
+          <span>BORDEAUX</span><span class="meta-divider"></span><span>07 49 24 04 04</span>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Portrait d'Ethan Touchat">
+        <img class="portrait-photo" src="ethan.png" alt="Ethan Touchat">
+        <span class="art-caption">Ethan Touchat</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>HTML / CSS</span><i>✦</i><span>DÉVELOPPEMENT</span><i>✦</i><span>FORMATION YNOV</span><i>✦</i>
+        <span>HTML / CSS</span><i>✦</i><span>DÉVELOPPEMENT</span><i>✦</i><span>FORMATION YNOV</span><i>✦</i>
+      </div>
+    </div>
+
+    <section id="apropos" class="content-section section-wrap">
+      <div class="section-heading"><p class="eyebrow">01 / À propos</p><h2>Curieux par nature.<br><span class="muted-heading">Précis par choix.</span></h2></div>
+      <div class="about-grid">
+        <aside class="about-note">
+          <span class="note-mark">“</span>
+          <p>Apprendre chaque jour, construire des projets concrets et progresser dans le développement web.</p>
+          <span class="note-signature">Mes objectifs</span>
+        </aside>
+        <div class="about-copy">
+          <p>Actuellement étudiant à Ynov Bordeaux, je suis motivé par la création de sites web et de jeux.</p>
+          <p>J'ai réalisé un site web en HTML/CSS et je développe actuellement mes compétences dans la programmation en Go.</p>
+          <a class="text-link" href="#contact">Discutons ensemble <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section id="competences" class="skills-section content-section">
+      <div class="section-wrap">
+        <div class="section-heading"><p class="eyebrow">02 / Compétences</p><h2>Un mélange<br><span class="muted-heading">pratique &amp; créatif.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><span class="skill-number">01</span><span class="skill-icon">Go</span><h3>Programmation</h3><p>Création d'un jeu en langage Go.</p><div class="tag-list"><span>Go</span><span>Algorithmique</span></div></article>
+          <article class="skill-card"><span class="skill-number">02</span><span class="skill-icon">&lt;/&gt;</span><h3>Développement web</h3><p>Création de sites web avec HTML et CSS.</p><div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></article>
+          <article class="skill-card"><span class="skill-number">03</span><span class="skill-icon">A</span><h3>Langues</h3><p>Français natif, anglais de niveau intermédiaire.</p><div class="tag-list"><span>Français</span><span>Anglais</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projets" class="projects-section content-section section-wrap">
+      <div class="section-heading-row">
+        <div class="section-heading"><p class="eyebrow">03 / Projets</p><h2>Expériences &amp;<br><span class="muted-heading">formations.</span></h2></div>
+        <p class="section-aside">Projets réalisés et études suivies à Ynov Bordeaux.</p>
+      </div>
+      <div class="project-toolbar">
+        <div class="filter-list" role="group" aria-label="Filtrer les projets">
+          <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">Tout</button>
+          <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web</button>
+          <button class="filter-button" type="button" data-filter="jeu" aria-pressed="false">Jeu</button>
+          <button class="filter-button" type="button" data-filter="formation" aria-pressed="false">Formation</button>
+        </div>
+        <div class="carousel-controls" aria-label="Navigation du carrousel">
+          <span class="carousel-status" aria-live="polite">Projet 1 sur 3</span>
+          <button class="carousel-button" type="button" data-carousel="previous" aria-label="Projet précédent">←</button>
+          <button class="carousel-button" type="button" data-carousel="next" aria-label="Projet suivant">→</button>
+        </div>
+      </div>
+      <div class="project-grid" aria-live="polite" aria-label="Projets">
+        <article class="project-card reveal" data-category="web"><div class="project-art project-art-one"><span class="art-label">Site<br>web</span><span class="art-sparkle">✦</span></div><div class="project-info"><div><p class="project-type">EXPÉRIENCE / WEB</p><h3>Création d'un site HTML/CSS</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div></article>
+        <article class="project-card reveal" data-category="jeu" hidden><div class="project-art project-art-two"><span class="orbit-word">Go</span><span class="terra-leaf"></span></div><div class="project-info"><div><p class="project-type">PROJET / AVRIL 2026</p><h3>Jeu en langage Go</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div></article>
+        <article class="project-card reveal" data-category="formation" hidden><div class="project-art project-art-three"><span class="poster-small">FORMATION YNOV</span><strong class="poster-big">YN<span>O</span>V</strong><span class="poster-date">2026 / BORDEAUX</span></div><div class="project-info"><div><p class="project-type">FORMATION / BAC +1</p><h3>Bachelor Informatique</h3></div><span class="project-arrow" aria-hidden="true">↗</span></div></article>
+      </div>
+    </section>
+
+    <section id="cv" class="resume-section content-section">
+      <div class="section-wrap resume-grid">
+        <div class="resume-copy">
+          <p class="eyebrow">04 / CV interactif</p>
+          <h2>Mon parcours,<br><span class="muted-heading">en mode aventure.</span></h2>
+          <p>Étudiant en informatique à Ynov Bordeaux, je développe mes compétences en web et en programmation avec des projets concrets.</p>
+          <div class="xp-panel">
+            <div class="xp-topline"><span>Niveau <strong id="resume-level">1</strong></span><span><strong id="resume-xp">0</strong> XP</span></div>
+            <div class="xp-track" id="xp-progress-track" role="progressbar" aria-label="Progression des quêtes" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><span id="xp-progress"></span></div>
+            <p class="xp-badge"><span aria-hidden="true">✦</span><span id="resume-badge">Explorateur débutant</span></p>
+          </div>
+        </div>
+        <div>
+          <p class="eyebrow">Quêtes de découverte</p>
+          <div class="quest-list">
+            <label class="quest-item"><input type="checkbox" data-quest="web"><span class="quest-check" aria-hidden="true"></span><span class="quest-body"><strong>QUÊTE 01 · PROJET</strong><span>Découvrir le site HTML/CSS</span></span><span class="quest-xp">+50 XP</span></label>
+            <label class="quest-item"><input type="checkbox" data-quest="jeu"><span class="quest-check" aria-hidden="true"></span><span class="quest-body"><strong>QUÊTE 02 · PROGRAMMATION</strong><span>Découvrir le jeu en Go</span></span><span class="quest-xp">+50 XP</span></label>
+            <label class="quest-item"><input type="checkbox" data-quest="formation"><span class="quest-check" aria-hidden="true"></span><span class="quest-body"><strong>QUÊTE 03 · ÉTUDES</strong><span>Découvrir ma formation à Ynov</span></span><span class="quest-xp">+50 XP</span></label>
+          </div>
+          <p class="xp-badge" id="quest-storage-status" role="status" aria-live="polite">Ta progression est enregistrée sur cet appareil.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section section-wrap">
+      <div class="contact-intro">
+        <p class="eyebrow">05 / Contact</p>
+        <h2>Créons quelque chose.</h2>
+        <p>Vous avez un projet ou simplement une idée ? Échangeons-en.</p>
+        <a class="contact-email" href="mailto:ethan.touchat@ynov.com">ethan.touchat@ynov.com</a>
+        <p class="visit-counter">Visites sur cet appareil : <strong id="visit-count">0</strong></p>
+      </div>
+      <form class="contact-form" novalidate>
+        <div class="form-field"><label for="name">Nom</label><input id="name" name="name" autocomplete="name" placeholder="Votre nom" required minlength="2" aria-describedby="name-error"><span class="field-error" id="name-error"></span></div>
+        <div class="form-field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@example.com" required aria-describedby="email-error"><span class="field-error" id="email-error"></span></div>
+        <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Parlez-moi de votre projet" required minlength="10" aria-describedby="message-error"></textarea><span class="field-error" id="message-error"></span></div>
+        <button class="button button-primary submit-button" type="submit">Envoyer <span>↗</span></button>
+        <p class="form-note" role="status" aria-live="polite">Le formulaire ouvrira votre application de messagerie après validation.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner section-wrap">
+      <a class="wordmark" href="#">Ethan<span>.</span></a>
+      <p>© 2026 - Ethan Touchat <span>✦</span></p>
+      <a class="back-to-top" href="#">Retour en haut ↑</a>
+    </div>
+  </footer>
+
+  <script>
+    document.documentElement.classList.add("js");
+    const root = document.documentElement;
+    const themeToggle = document.querySelector(".theme-toggle");
+    const themeLabel = themeToggle.querySelector(".theme-label");
+    const storedTheme = localStorage.getItem("yboost-theme");
+    if (storedTheme === "dark" || storedTheme === "light") {
+      root.dataset.theme = storedTheme;
+    }
+    const updateThemeLabel = () => {
+      themeLabel.textContent = root.dataset.theme === "dark" ? "Thème clair" : "Thème sombre";
+      themeToggle.setAttribute("aria-label", root.dataset.theme === "dark" ? "Activer le thème clair" : "Activer le thème sombre");
+    };
+    updateThemeLabel();
+    themeToggle.addEventListener("click", () => {
+      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
+      localStorage.setItem("yboost-theme", root.dataset.theme);
+      updateThemeLabel();
+    });
+
+    const projectCards = Array.from(document.querySelectorAll(".project-card"));
+    const filterButtons = Array.from(document.querySelectorAll("[data-filter]"));
+    const carouselStatus = document.querySelector(".carousel-status");
+    const carouselButtons = Array.from(document.querySelectorAll("[data-carousel]"));
+    let activeFilter = "all";
+    let activeProject = 0;
+    const getFilteredProjects = () => projectCards.filter((card) =>
+      activeFilter === "all" || card.dataset.category === activeFilter
+    );
+    const renderProjects = () => {
+      const filteredProjects = getFilteredProjects();
+      activeProject = Math.min(activeProject, filteredProjects.length - 1);
+      projectCards.forEach((card) => {
+        card.hidden = filteredProjects[activeProject] !== card;
+      });
+      carouselStatus.textContent = `Projet ${activeProject + 1} sur ${filteredProjects.length}`;
+      carouselButtons.forEach((button) => {
+        button.disabled = filteredProjects.length < 2;
+      });
+    };
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        activeProject = 0;
+        filterButtons.forEach((filterButton) => {
+          const isActive = filterButton === button;
+          filterButton.classList.toggle("is-active", isActive);
+          filterButton.setAttribute("aria-pressed", String(isActive));
+        });
+        renderProjects();
+      });
+    });
+    carouselButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        const filteredProjects = getFilteredProjects();
+        activeProject = (activeProject + (button.dataset.carousel === "next" ? 1 : -1) + filteredProjects.length) % filteredProjects.length;
+        renderProjects();
+      });
+    });
+    renderProjects();
+
+    const visitCountElement = document.querySelector("#visit-count");
+    const visitCount = Number.parseInt(localStorage.getItem("yboost-visits") || "0", 10);
+    const nextVisitCount = Number.isFinite(visitCount) && visitCount >= 0 ? visitCount + 1 : 1;
+    localStorage.setItem("yboost-visits", String(nextVisitCount));
+    visitCountElement.textContent = String(nextVisitCount);
+
+    const questInputs = Array.from(document.querySelectorAll("[data-quest]"));
+    const questStorageStatus = document.querySelector("#quest-storage-status");
+    const savedQuests = JSON.parse(localStorage.getItem("yboost-quests") || "{}");
+    questInputs.forEach((input) => {
+      input.checked = savedQuests[input.dataset.quest] === true;
+    });
+    const updateQuestProgress = () => {
+      const completedQuests = questInputs.filter((input) => input.checked).length;
+      const totalXp = completedQuests * 50;
+      document.querySelector("#resume-xp").textContent = String(totalXp);
+      document.querySelector("#resume-level").textContent = String(Math.floor(totalXp / 50) + 1);
+      document.querySelector("#xp-progress").style.width = `${(completedQuests / questInputs.length) * 100}%`;
+      document.querySelector("#xp-progress-track").setAttribute("aria-valuenow", String(completedQuests));
+      document.querySelector("#resume-badge").textContent = completedQuests === questInputs.length
+        ? "Parcours terminé"
+        : completedQuests > 0 ? "Explorateur confirmé" : "Explorateur débutant";
+      const questState = {};
+      questInputs.forEach((input) => {
+        questState[input.dataset.quest] = input.checked;
+      });
+      localStorage.setItem("yboost-quests", JSON.stringify(questState));
+    };
+    questInputs.forEach((input) => input.addEventListener("change", updateQuestProgress));
+    updateQuestProgress();
+
+    const form = document.querySelector(".contact-form");
+    const formNote = form.querySelector(".form-note");
+    const fields = [
+      { input: form.elements.name, error: document.querySelector("#name-error"), message: "Indique ton nom (au moins 2 caractères)." },
+      { input: form.elements.email, error: document.querySelector("#email-error"), message: "Indique une adresse e-mail valide." },
+      { input: form.elements.message, error: document.querySelector("#message-error"), message: "Écris un message d'au moins 10 caractères." }
+    ];
+    const validateField = ({ input, error }) => {
+      const value = input.value.trim();
+      let message = "";
+      if (!value) {
+        message = "Ce champ est obligatoire.";
+      } else if (input.name === "name" && value.length < 2) {
+        message = "Le nom doit contenir au moins 2 caractères.";
+      } else if (input.name === "email" && !input.validity.valid) {
+        message = "Indique une adresse e-mail valide.";
+      } else if (input.name === "message" && value.length < 10) {
+        message = "Le message doit contenir au moins 10 caractères.";
+      }
+      error.textContent = message;
+      input.setAttribute("aria-invalid", String(Boolean(message)));
+      return !message;
+    };
+    fields.forEach((field) => {
+      field.input.addEventListener("input", () => {
+        validateField(field);
+        if (formNote.classList.contains("is-error") && fields.every((item) => item.input.value.trim() && validateField(item))) {
+          formNote.textContent = "Le formulaire ouvrira votre application de messagerie après validation.";
+          formNote.className = "form-note";
+        }
+      });
+      field.input.addEventListener("blur", () => validateField(field));
+    });
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const isValid = fields.map(validateField).every(Boolean);
+      if (!isValid) {
+        formNote.textContent = "Corrige les champs indiqués avant de continuer.";
+        formNote.className = "form-note is-error";
+        return;
+      }
+      const subject = encodeURIComponent(`Message de ${form.elements.name.value.trim()}`);
+      const body = encodeURIComponent(`${form.elements.message.value.trim()}\n\nRépondre à : ${form.elements.email.value.trim()}`);
+      formNote.textContent = "Ton application de messagerie va s'ouvrir pour envoyer le message.";
+      formNote.className = "form-note is-success";
+      window.location.href = `mailto:ethan.touchat@ynov.com?subject=${subject}&body=${body}`;
+    });
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion) {
+      const revealItems = document.querySelectorAll(".hero, .content-section .section-heading, .about-note, .about-copy, .skill-card, .contact-intro, .contact-form, .resume-grid > *");
+      revealItems.forEach((item) => item.classList.add("reveal"));
+      if ("IntersectionObserver" in window) {
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12 });
+        revealItems.forEach((item) => revealObserver.observe(item));
+      } else {
+        revealItems.forEach((item) => item.classList.add("is-visible"));
+      }
+    }
+  </script>
+</body>
+</html>
