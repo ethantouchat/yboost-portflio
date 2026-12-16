@@ -102,7 +102,7 @@ h1, h2, h3, p { margin-top: 0; }
 .art-card-kicker { color: var(--muted); font-size: .62rem; font-weight: 700; letter-spacing: .15em; }
 .art-card-title { margin-top: .8rem; font-size: clamp(1.8rem, 3vw, 2.8rem); font-weight: 700; letter-spacing: -.07em; line-height: .98; }
 .art-card-mark { position: absolute; right: 1rem; bottom: .7rem; color: var(--coral); font-size: 2.2rem; }
-.art-caption { position: absolute; right: 10%; bottom: 12%; color: var(--green-dark); font-size: .75rem; font-weight: 650; }
+.art-caption { position: absolute; z-index: 1; bottom: 7%; left: 50%; padding: .4rem .8rem; transform: translateX(-50%); border-radius: 999px; background: var(--surface); color: var(--green-dark); font-size: .85rem; font-weight: 700; white-space: nowrap; }
 .portrait-photo {
   width: 56%;
   aspect-ratio: 1;
@@ -220,24 +220,10 @@ h1, h2, h3, p { margin-top: 0; }
 .resume-download { display: flex; justify-content: space-between; padding-top: 1.2rem; color: #f7f5eb; font-size: .82rem; text-decoration: none; }
 .resume-download:hover { color: var(--lime); }
 
-.contact-section { display: grid; grid-template-columns: 1fr .8fr; gap: 6rem; align-items: start; padding-block: 7.5rem; }
+.contact-section { display: grid; grid-template-columns: 1fr; gap: 6rem; align-items: start; padding-block: 7.5rem; }
 .contact-intro h2 { font-size: clamp(3rem, 5vw, 4.5rem); }
-.contact-intro > p:not(.eyebrow):not(.visit-counter) { max-width: 390px; color: var(--muted); }
-.contact-email { display: inline-flex; align-items: center; gap: .5rem; margin-top: .6rem; color: var(--green); font-size: 1.08rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-.visit-counter { margin-top: 3.5rem; color: var(--muted); font-size: .76rem; }
-.visit-counter strong { color: var(--ink); }
-.visit-counter span { margin-left: .35rem; color: var(--coral); }
-.contact-form { padding: 1.8rem; border: 1px solid var(--line); background: var(--surface); box-shadow: var(--shadow); }
-.form-field { margin-bottom: 1.15rem; }
-.form-field label { display: block; margin-bottom: .4rem; font-size: .76rem; font-weight: 700; }
-.form-field input, .form-field textarea { display: block; width: 100%; padding: .78rem .85rem; border: 1px solid var(--line); border-radius: 3px; background: var(--paper); color: var(--ink); font-size: .82rem; resize: vertical; }
-.form-field input::placeholder, .form-field textarea::placeholder { color: #999c93; }
-.form-field [aria-invalid="true"] { border-color: #bd5549; }
-.field-error { display: block; min-height: 1.1rem; padding-top: .18rem; color: #bd5549; font-size: .68rem; }
-.submit-button { width: 100%; }
-.form-note { margin: .8rem 0 0; color: var(--muted); font-size: .68rem; text-align: center; }
-.form-note.is-success { color: var(--green); }
-.form-note.is-error { color: #bd5549; }
+.contact-details { display: flex; flex-direction: column; align-items: flex-start; gap: .75rem; }
+.contact-email { display: inline-flex; align-items: center; gap: .5rem; color: var(--green); font-size: 1.08rem; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .site-footer { border-top: 1px solid var(--line); }
 .footer-inner { display: flex; min-height: 82px; align-items: center; justify-content: space-between; gap: 1rem; }
 .footer-inner p { margin: 0; color: var(--muted); font-size: .72rem; }
@@ -265,7 +251,9 @@ h1, h2, h3, p { margin-top: 0; }
   .theme-label { font-size: .72rem; }
   .hero { grid-template-columns: 1fr; gap: 2rem; padding-block: 3.5rem; }
   .hero h1 { font-size: clamp(3.3rem, 14vw, 5rem); }
-  .hero-art { min-height: 300px; }
+  .hero-art { min-height: 360px; }
+  .portrait-photo { width: min(56%, 240px); }
+  .art-caption { bottom: 3%; }
   .art-card { width: 55%; min-height: 180px; }
   .hero-meta { margin-top: 2.3rem; }
   .content-section { padding-block: 5rem; }
@@ -288,8 +276,6 @@ h1, h2, h3, p { margin-top: 0; }
   .project-arrow { width: 29px; height: 29px; }
   .resume-grid { gap: 2.5rem; }
   .contact-section { padding-block: 5rem; }
-  .visit-counter { margin-top: 2rem; }
-  .contact-form { padding: 1.2rem; }
 }
 
 @media (max-width: 390px) {

@@ -129,18 +129,12 @@
     <section id="contact" class="contact-section section-wrap">
       <div class="contact-intro">
         <p class="eyebrow">05 / Contact</p>
-        <h2>Créons quelque chose.</h2>
-        <p>Vous avez un projet ou simplement une idée ? Échangeons-en.</p>
-        <a class="contact-email" href="mailto:ethan.touchat@ynov.com">ethan.touchat@ynov.com</a>
-        <p class="visit-counter">Visites sur cet appareil : <strong id="visit-count">0</strong></p>
+        <h2>Mon contact</h2>
+        <div class="contact-details">
+          <a class="contact-email" href="mailto:ethan.touchat@ynov.com">ethan.touchat@ynov.com</a>
+          <a class="contact-email" href="tel:+33749240404">07 49 24 04 04</a>
+        </div>
       </div>
-      <form class="contact-form" novalidate>
-        <div class="form-field"><label for="name">Nom</label><input id="name" name="name" autocomplete="name" placeholder="Votre nom" required minlength="2" aria-describedby="name-error"><span class="field-error" id="name-error"></span></div>
-        <div class="form-field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" placeholder="vous@example.com" required aria-describedby="email-error"><span class="field-error" id="email-error"></span></div>
-        <div class="form-field"><label for="message">Message</label><textarea id="message" name="message" rows="5" placeholder="Parlez-moi de votre projet" required minlength="10" aria-describedby="message-error"></textarea><span class="field-error" id="message-error"></span></div>
-        <button class="button button-primary submit-button" type="submit">Envoyer <span>↗</span></button>
-        <p class="form-note" role="status" aria-live="polite">Le formulaire ouvrira votre application de messagerie après validation.</p>
-      </form>
     </section>
   </main>
 
@@ -213,12 +207,6 @@
     });
     renderProjects();
 
-    const visitCountElement = document.querySelector("#visit-count");
-    const visitCount = Number.parseInt(localStorage.getItem("yboost-visits") || "0", 10);
-    const nextVisitCount = Number.isFinite(visitCount) && visitCount >= 0 ? visitCount + 1 : 1;
-    localStorage.setItem("yboost-visits", String(nextVisitCount));
-    visitCountElement.textContent = String(nextVisitCount);
-
     const questInputs = Array.from(document.querySelectorAll("[data-quest]"));
     const questStorageStatus = document.querySelector("#quest-storage-status");
     const savedQuests = JSON.parse(localStorage.getItem("yboost-quests") || "{}");
@@ -244,57 +232,9 @@
     questInputs.forEach((input) => input.addEventListener("change", updateQuestProgress));
     updateQuestProgress();
 
-    const form = document.querySelector(".contact-form");
-    const formNote = form.querySelector(".form-note");
-    const fields = [
-      { input: form.elements.name, error: document.querySelector("#name-error"), message: "Indique ton nom (au moins 2 caractères)." },
-      { input: form.elements.email, error: document.querySelector("#email-error"), message: "Indique une adresse e-mail valide." },
-      { input: form.elements.message, error: document.querySelector("#message-error"), message: "Écris un message d'au moins 10 caractères." }
-    ];
-    const validateField = ({ input, error }) => {
-      const value = input.value.trim();
-      let message = "";
-      if (!value) {
-        message = "Ce champ est obligatoire.";
-      } else if (input.name === "name" && value.length < 2) {
-        message = "Le nom doit contenir au moins 2 caractères.";
-      } else if (input.name === "email" && !input.validity.valid) {
-        message = "Indique une adresse e-mail valide.";
-      } else if (input.name === "message" && value.length < 10) {
-        message = "Le message doit contenir au moins 10 caractères.";
-      }
-      error.textContent = message;
-      input.setAttribute("aria-invalid", String(Boolean(message)));
-      return !message;
-    };
-    fields.forEach((field) => {
-      field.input.addEventListener("input", () => {
-        validateField(field);
-        if (formNote.classList.contains("is-error") && fields.every((item) => item.input.value.trim() && validateField(item))) {
-          formNote.textContent = "Le formulaire ouvrira votre application de messagerie après validation.";
-          formNote.className = "form-note";
-        }
-      });
-      field.input.addEventListener("blur", () => validateField(field));
-    });
-    form.addEventListener("submit", (event) => {
-      event.preventDefault();
-      const isValid = fields.map(validateField).every(Boolean);
-      if (!isValid) {
-        formNote.textContent = "Corrige les champs indiqués avant de continuer.";
-        formNote.className = "form-note is-error";
-        return;
-      }
-      const subject = encodeURIComponent(`Message de ${form.elements.name.value.trim()}`);
-      const body = encodeURIComponent(`${form.elements.message.value.trim()}\n\nRépondre à : ${form.elements.email.value.trim()}`);
-      formNote.textContent = "Ton application de messagerie va s'ouvrir pour envoyer le message.";
-      formNote.className = "form-note is-success";
-      window.location.href = `mailto:ethan.touchat@ynov.com?subject=${subject}&body=${body}`;
-    });
-
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     if (!reduceMotion) {
-      const revealItems = document.querySelectorAll(".hero, .content-section .section-heading, .about-note, .about-copy, .skill-card, .contact-intro, .contact-form, .resume-grid > *");
+      const revealItems = document.querySelectorAll(".hero, .content-section .section-heading, .about-note, .about-copy, .skill-card, .contact-intro, .resume-grid > *");
       revealItems.forEach((item) => item.classList.add("reveal"));
       if ("IntersectionObserver" in window) {
         const revealObserver = new IntersectionObserver((entries, observer) => {
